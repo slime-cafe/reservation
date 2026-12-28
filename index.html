@@ -1,0 +1,151 @@
+<!doctype html><html lang="ko"><head><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'unsafe-inline'; connect-src https://slime-cafe-reservation.umjui7481.chatgpt.site; base-uri 'none'; form-action 'none'"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#FFF9F0"><title>슬라임 카페 예약 · 융합탐구부</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&amp;display=swap"><style>
+:root{
+  color-scheme:light;--rose:#EF7C9B;--berry:#B83D67;--pink:#FFC3D0;--blush:#FFBCD1;--lemon:#FFE58B;--cream:#FFF9F0;--text:#342E37;--muted:#6F626A;--line:#E6D9D5;
+  --title:"Jua","Arial Rounded MT Bold","Nanum Gothic","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  font-family:Pretendard,"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--text);font-size:16px;line-height:1.48;-webkit-font-smoothing:antialiased}
+main{max-width:458px;margin:auto;padding:19px 19px 25px}
+header{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:750;letter-spacing:-.035em;margin-bottom:17px}
+.brandmark{position:relative;width:32px;height:28px;display:block;background:var(--blush);border:1.5px solid #63384B;border-radius:52% 48% 44% 56% / 61% 53% 47% 39%;transform:rotate(-9deg);flex:none}
+.brandmark:before{content:"";position:absolute;left:8px;top:10px;width:3px;height:4px;background:#63384B;border-radius:9px;box-shadow:12px 0 #63384B}
+.brandmark:after{content:"";position:absolute;top:15px;left:13px;width:6px;height:3px;border-bottom:1.5px solid #63384B;border-radius:50%}
+.brandmark span{display:none}
+.hero{position:relative;overflow:hidden;isolation:isolate;border:1px solid #E99AAF;border-radius:21px;background:var(--pink);padding:22px 22px 20px;min-height:158px}
+.hero .copy{position:relative;z-index:2}
+.hero p{margin:0;color:#74334C;font-weight:800;font-size:12px;letter-spacing:.12em}
+.hero h1{font-family:var(--title);font-size:clamp(32px,9.4vw,42px);line-height:1.04;letter-spacing:-.06em;font-weight:400;margin:11px 0 11px;color:#3B2635}
+.hero .sub{font-size:14px;font-weight:650;line-height:1.4;color:#59434D;max-width:220px;letter-spacing:-.035em}
+.sticker{position:absolute;right:12px;bottom:16px;width:124px;height:126px;z-index:1;transform:rotate(7deg)}
+.sticker .pool{position:absolute;width:112px;height:28px;left:8px;bottom:0;background:#FDE89C;border:1px solid #BD9D54;border-radius:50%;transform:rotate(-9deg)}
+.sticker .slime{position:absolute;left:10px;bottom:16px;width:102px;height:84px;background:#F59ABC;border:2px solid #75465A;border-radius:48% 52% 38% 62% / 61% 61% 39% 39%;box-shadow:3px 4px 0 #E790A8}
+.sticker .slime:before{content:"";position:absolute;width:24px;height:10px;left:12px;top:14px;border-top:3px solid #FFF5FA;border-radius:50%;transform:rotate(-22deg)}
+.sticker .slime:after{content:"";position:absolute;left:32px;top:35px;width:5px;height:7px;background:#66394F;border-radius:50%;box-shadow:28px 0 #66394F}
+.sticker .smile{position:absolute;left:43px;top:46px;width:12px;height:6px;border-bottom:2px solid #66394F;border-radius:0 0 50% 50%}
+.sticker .cheek{position:absolute;left:19px;top:48px;width:12px;height:6px;background:#F29EAD;border-radius:50%;box-shadow:51px 0 #F29EAD}
+.sticker .sparkle{position:absolute;right:0;top:0;color:#9B5269;font-size:29px;line-height:1;text-shadow:1px 1px #FFF9F0;transform:rotate(-15deg)}
+.sticker .dot{position:absolute;left:6px;top:12px;width:10px;height:10px;border-radius:50%;background:#FFE58B;border:1px solid #BA8C46}
+.card{margin-top:15px;background:#FFF;padding:22px 20px 19px;border:1px solid var(--line);border-radius:19px;box-shadow:0 4px 0 #F1E4DF}
+.card h2{font-family:var(--title);font-weight:400;margin:0 0 17px;font-size:25px;letter-spacing:-.04em;line-height:1.15;color:#3E3038}
+.field{margin-bottom:14px}
+label{display:block;font-size:15px;font-weight:750;margin-bottom:6px;color:#4C3D47;letter-spacing:-.025em}
+input{width:100%;height:51px;background:#FFFDFA;color:var(--text);border:1px solid #DCCDD0;border-radius:10px;padding:0 13px;font:inherit;font-size:17px;outline:none;transition:border-color .12s,box-shadow .12s}
+input::placeholder{color:#9C8F95}
+input:focus{border-color:#CF5C80;box-shadow:0 0 0 3px #FCE0E9}
+input:invalid:not(:placeholder-shown):not(:focus){border-color:#B7556D}
+.submit{margin-top:2px;width:100%;height:55px;border:1px solid #A63860;border-radius:12px;background:var(--berry);color:#FFF;font-family:var(--title);font-size:22px;font-weight:400;cursor:pointer;box-shadow:0 3px 0 #872E4B;transition:background .15s,transform .15s}
+.submit:hover{background:#A8325C}.submit:active{transform:translateY(2px);box-shadow:0 1px 0 #872E4B}
+.submit:focus-visible{outline:3px solid #F2A2BD;outline-offset:3px}.submit:disabled{opacity:.65;cursor:wait}
+.note{margin:13px 0 0;font-size:13px;line-height:1.5;color:var(--muted);text-align:center}
+.message{margin:0 0 12px;padding:11px 12px;font-size:14px;border-radius:9px;color:#973754;background:#FCE8EC;display:none}.message:not(:empty){display:block}
+.success{text-align:center;padding:31px 20px}
+.check{display:grid;place-items:center;margin:0 auto 14px;width:64px;height:64px;background:var(--blush);color:#9A345D;border:1px solid #E691B3;border-radius:48% 52% 56% 44%;font-size:32px;font-weight:700}
+.success h2{margin:0 0 9px;font-size:26px}.success p{margin:0 0 23px;color:var(--muted)}
+footer{text-align:center;font-size:12px;color:#8D7C86;margin-top:18px}
+button.secondary{border:1px solid #E6A6BD;border-radius:10px;background:#FCE3ED;padding:11px 15px;color:#8C3D60;font:inherit;font-weight:750;cursor:pointer}
+[hidden]{display:none!important}
+@media(max-width:360px){main{padding:14px 12px 22px}.card{padding:18px 15px}.hero{padding:20px 15px}.hero .sub{max-width:173px}.sticker{right:3px;width:110px;transform:scale(.82) rotate(7deg);transform-origin:right bottom}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.modebar{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:15px;padding:5px;background:#F9EDE7;border:1px solid #E7D8D2;border-radius:13px}
+.modebar button{min-height:43px;border:1px solid transparent;border-radius:9px;background:transparent;font-family:var(--title);font-size:19px;color:#6D5360;cursor:pointer}
+.modebar button[aria-pressed="true"]{background:#FFF;color:#A03E60;border-color:#E8B1C1;box-shadow:0 2px 0 #ECD3D1}
+.modebar button:focus-visible,.lookup-link:focus-visible{outline:3px solid #F2A2BD;outline-offset:2px}
+.modebar button:disabled{cursor:wait;opacity:.7}
+.card{margin-top:11px}
+.lookup-caption{color:#6F626A;font-size:14px;margin:-5px 0 18px;line-height:1.55}
+.lookup-submit{background:#B83D67;border-color:#9D3057;box-shadow:0 3px 0 #872E4B}
+.lookup-submit:hover{background:#A8325C}.lookup-submit:active{box-shadow:0 1px 0 #872E4B}
+.lookup-result{margin-top:16px;padding:16px;background:#FFF1F6;border:1px solid #EDB8CB;border-radius:12px}
+.lookup-result[data-state="not-found"]{background:#FFF4DE;border-color:#E8D1A2}
+.lookup-result[data-state="archived"]{background:#F8F2EC;border-color:#E4D2C6}
+.lookup-result h3{font-family:var(--title);font-size:22px;font-weight:400;margin:0 0 7px;color:#803658}
+.lookup-result[data-state="not-found"] h3,.lookup-result[data-state="archived"] h3{color:#755B3E}
+.lookup-result p{font-size:14px;color:#625860;line-height:1.55;margin:0}
+.lookup-result .received{margin-top:13px;border-top:1px solid #F0CBD9;padding-top:10px;display:flex;align-items:baseline;justify-content:space-between;gap:10px;font-size:14px;color:#805A6D}
+.received strong{color:#693B51;font-variant-numeric:tabular-nums;font-weight:750;text-align:right}
+.queue-card{margin:14px 0 4px;border:1px solid #EA9FBC;border-radius:13px;background:#fff;padding:14px 12px;text-align:center}
+.queue-card .queue-label{font-size:14px;font-weight:700;color:#8F3C60}
+.queue-number{font-family:var(--title);font-size:56px;line-height:1.25;color:#B33D69;letter-spacing:-1px}
+.queue-number small{font-family:inherit;font-size:24px;margin-left:4px}
+.queue-card .queue-hint{font-size:13px;line-height:1.5;margin-top:2px}
+.sync-text{font-size:12px!important;margin-top:12px!important;color:#805A6D!important}
+.sync-text[data-stale="true"]{color:#925829!important}
+.lookup-link{border:0;background:none;color:#A03E60;text-decoration:underline;text-underline-offset:3px;font:inherit;font-weight:700;padding:10px 5px;cursor:pointer}
+.success-actions{display:flex;align-items:center;justify-content:center;gap:13px;flex-wrap:wrap}
+@media(max-width:360px){.modebar button{font-size:18px}.modebar{margin-top:12px}.card{margin-top:10px}}
+</style></head><body><main><header><div aria-hidden="true" class="brandmark"><span>✳</span></div>융합탐구부</header><section class="hero"><div class="copy"><p>SLIME CAFÉ</p><h1>슬라임 카페<br>예약하기</h1><div class="sub">정보를 입력하고 카페를 예약해 주세요.</div></div><div class="sticker" aria-hidden="true"><div class="pool"></div><div class="slime"><div class="smile"></div><div class="cheek"></div></div><div class="sparkle">✧</div><div class="dot"></div></div></section><nav class="modebar" aria-label="예약 메뉴"><button type="button" id="modeBooking" aria-pressed="true">예약 신청</button><button type="button" id="modeLookup" aria-pressed="false">예약 확인</button></nav><section class="card" id="entry"><h2>예약 정보</h2><form id="form"><div class="field"><label for="name">이름</label><input id="name" name="name" placeholder="이름을 입력하세요" autocomplete="name" maxlength="80" required></div><div class="field"><label for="phone">전화번호</label><input id="phone" name="phone" placeholder="010-1234-5678" type="tel" autocomplete="tel" maxlength="30" required></div><div class="field"><label for="student">학번</label><input id="student" name="student" placeholder="학번을 입력하세요" inputmode="numeric" pattern="[0-9]{1,20}" maxlength="20" required></div><div class="message" id="message" role="alert"></div><button class="submit" id="submit" type="submit">예약 신청</button><p class="note">입력 정보는 예약 확인 및 현장 운영에 사용됩니다.</p></form></section><section class="card success" id="success" hidden aria-live="polite"><div class="check" aria-hidden="true">✓</div><h2>예약이 완료되었습니다!</h2><p>슬라임 카페에서 만나요.</p><div class="success-actions"><button class="secondary" id="again" type="button">처음 화면으로</button><button class="lookup-link" id="successLookup" type="button">내 예약 확인</button></div></section><section class="card" id="lookup" hidden><h2>내 예약 확인</h2><p class="lookup-caption">예약할 때 입력한 학번과 이름으로 내 예약과 실시간 대기 인원을 확인해 주세요.</p><form id="lookupForm"><div class="field"><label for="lookupStudent">학번</label><input id="lookupStudent" name="student_id" placeholder="학번을 입력하세요" inputmode="numeric" pattern="[0-9]{1,20}" maxlength="20" required></div><div class="field"><label for="lookupName">이름</label><input id="lookupName" name="name" placeholder="이름을 입력하세요" autocomplete="off" maxlength="80" required></div><div class="message" id="lookupMessage" role="alert"></div><button class="submit lookup-submit" id="lookupSubmit" type="submit">예약 내역 확인</button></form><section class="lookup-result" id="lookupResult" hidden aria-live="polite"><h3 id="resultTitle"></h3><p id="resultDescription"></p><div class="queue-card" id="queueCard" hidden><p class="queue-label">내 앞에 남은 대기 인원</p><div class="queue-number"><span id="aheadCount">—</span><small>명</small></div><p class="queue-hint" id="queueHint"></p></div><p class="sync-text" id="queueSync" aria-live="off" hidden></p><div class="received" id="received" hidden><span>접수 시각</span><strong id="receivedAt"></strong></div></section><p class="note">대기 인원은 먼저 접수한 미완료 예약 기준입니다. 완료·보관된 예약은 제외됩니다.</p></section><footer>융합탐구부 슬라임 카페</footer></main><script>
+const query=id=>document.getElementById(id);
+const lookup=query('lookup'),lookupForm=query('lookupForm'),lookupResult=query('lookupResult'),lookupMessage=query('lookupMessage'),lookupSubmit=query('lookupSubmit'),modeBooking=query('modeBooking'),modeLookup=query('modeLookup');
+let lookupBusy=false,queueToken='',queueTimer=null,queueController=null,queueGeneration=0,queueLastSync=null;
+const syncFormatter=new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',hour:'numeric',minute:'2-digit',second:'2-digit',hour12:true});
+function stopQueue(){queueGeneration++;queueToken='';clearTimeout(queueTimer);queueTimer=null;if(queueController)queueController.abort();queueController=null;queueLastSync=null}
+function clearLookupResult(){stopQueue();lookupMessage.textContent='';lookupResult.hidden=true;query('resultTitle').textContent='';query('resultDescription').textContent='';query('receivedAt').textContent='';query('received').hidden=true;query('queueCard').hidden=true;query('queueSync').hidden=true}
+function syncText(text,stale){const node=query('queueSync');node.hidden=false;node.dataset.stale=String(stale);node.textContent=text}
+function displayReservation(record){
+  lookupResult.dataset.state=record.status;
+  const labels={pending:['예약 접수 완료','예약이 정상적으로 접수되었습니다. 현장 안내에 따라 이용해 주세요.'],completed:['이용 완료','처리가 완료된 예약입니다.'],archived:['보관된 예약','현재 활성 예약이 아닙니다. 운영자에게 문의해 주세요.']};
+  const label=labels[record.status]||labels.archived;
+  if(query('resultTitle').textContent!==label[0])query('resultTitle').textContent=label[0];
+  if(query('resultDescription').textContent!==label[1])query('resultDescription').textContent=label[1];
+  const date=new Date(record.created_at);if(!Number.isNaN(date.getTime())){query('receivedAt').textContent=timeFormatter.format(date);query('received').hidden=false}
+  const pending=record.status==='pending'&&Number.isSafeInteger(record.ahead)&&record.ahead>=0;
+  query('queueCard').hidden=!pending;
+  if(pending){const value=String(record.ahead);if(query('aheadCount').textContent!==value)query('aheadCount').textContent=value;const hint=record.ahead===0?'앞에 남은 예약이 없어요. 운영 안내를 따라 주세요.':'내 차례가 될 때까지 기다려 주세요.';if(query('queueHint').textContent!==hint)query('queueHint').textContent=hint}
+  queueLastSync=new Date();
+  if(record.status==='pending')syncText('자동 갱신 · '+syncFormatter.format(queueLastSync)+' 확인 (약 5초마다)',false);
+  else syncText(syncFormatter.format(queueLastSync)+' 확인',false);
+}
+function scheduleQueue(delay=5000){clearTimeout(queueTimer);queueTimer=null;if(queueToken&&!document.hidden&&!queueController)queueTimer=setTimeout(refreshQueue,delay)}
+async function refreshQueue(){
+  if(!queueToken||document.hidden||queueController)return;
+  const generation=queueGeneration,controller=new AbortController();queueController=controller;
+  const timeout=setTimeout(()=>controller.abort(),10000);
+  let delay=5000;
+  try{
+    const response=await fetch('https://slime-cafe-reservation.umjui7481.chatgpt.site/api/queue',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({token:queueToken}),signal:controller.signal});
+    const data=await response.json();
+    if(generation!==queueGeneration)return;
+    if(response.status===401){stopQueue();syncText('조회 시간이 끝났어요. 다시 예약 내역을 확인해 주세요.',true);return}
+    if(!response.ok||!data.ok)throw new Error('queue');
+    if(!data.found){stopQueue();query('queueCard').hidden=true;query('received').hidden=true;query('resultTitle').textContent='예약 내역이 없어요';query('resultDescription').textContent='예약 내역을 다시 확인해 주세요.';lookupResult.dataset.state='not-found';syncText('예약 내역 변경됨',true);return}
+    displayReservation(data.reservation);
+    if(data.reservation.status!=='pending')delay=15000;
+  }catch{
+    if(generation!==queueGeneration)return;
+    syncText('연결 확인 중 · '+(queueLastSync?'마지막 확인 '+syncFormatter.format(queueLastSync):'다시 조회해 주세요.'),true);
+    delay=8000;
+  }finally{clearTimeout(timeout);if(generation===queueGeneration){queueController=null;scheduleQueue(delay)}}
+}
+document.addEventListener('visibilitychange',()=>{if(document.hidden){clearTimeout(queueTimer);queueTimer=null}else scheduleQueue(0)});
+window.addEventListener('online',()=>scheduleQueue(0));
+window.addEventListener('pagehide',stopQueue);
+window.addEventListener('pageshow',event=>{if(event.persisted){clearLookupResult();if(!lookup.hidden)lookupMessage.textContent='예약 내역을 다시 확인해 주세요.'}});
+
+function setTabsDisabled(value){modeBooking.disabled=value;modeLookup.disabled=value}
+function showView(view){if(busy||lookupBusy)return;entry.hidden=view!=='booking';success.hidden=true;lookup.hidden=view!=='lookup';modeBooking.setAttribute('aria-pressed',String(view==='booking'));modeLookup.setAttribute('aria-pressed',String(view==='lookup'));message.textContent='';clearLookupResult();if(view==='lookup'){lookupForm.reset();query('lookupStudent').focus()}else{form.elements.namedItem('name').focus()}}
+const form=document.querySelector('#form'),submit=document.querySelector('#submit'),message=document.querySelector('#message'),entry=document.querySelector('#entry'),success=document.querySelector('#success');
+let busy=false;form.addEventListener('submit',async e=>{e.preventDefault();if(busy)return;message.textContent='';busy=true;setTabsDisabled(true);submit.disabled=true;submit.textContent='예약 접수 중…';try{let response=await fetch('https://slime-cafe-reservation.umjui7481.chatgpt.site/api/reservations',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:form.elements.namedItem('name').value,phone:form.elements.namedItem('phone').value,student_id:form.elements.namedItem('student').value})});let data;try{data=await response.json()}catch{throw new Error('서버 응답을 확인할 수 없습니다. 잠시 후 다시 시도해 주세요.')}if(!response.ok||data.ok!==true){message.textContent=data.message||'예약 접수에 실패했습니다. 다시 시도해 주세요.';return}form.reset();entry.hidden=true;success.hidden=false;window.scrollTo({top:0,behavior:'smooth'});document.querySelector('#again').focus()}catch(error){message.textContent='연결 또는 접수 결과를 확인할 수 없습니다. 다시 시도해 주세요. 이미 접수되었다면 중복 안내가 표시됩니다.'}finally{busy=false;setTabsDisabled(false);submit.disabled=false;submit.textContent='예약 신청'}});
+query('again').onclick=()=>showView('booking');
+modeBooking.onclick=()=>showView('booking');modeLookup.onclick=()=>showView('lookup');query('successLookup').onclick=()=>showView('lookup');
+lookupForm.addEventListener('input',clearLookupResult);
+const timeFormatter=new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',month:'long',day:'numeric',hour:'numeric',minute:'2-digit',hour12:true});
+lookupForm.addEventListener('submit',async e=>{
+  e.preventDefault();if(lookupBusy||busy)return;clearLookupResult();
+  lookupBusy=true;setTabsDisabled(true);lookupSubmit.disabled=true;lookupSubmit.textContent='조회 중…';const lookupName=lookupForm.elements.namedItem('name'),lookupStudent=lookupForm.elements.namedItem('student_id');lookupName.readOnly=true;lookupStudent.readOnly=true;
+  try{
+    const response=await fetch('https://slime-cafe-reservation.umjui7481.chatgpt.site/api/lookup',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:lookupForm.elements.namedItem('name').value,student_id:lookupForm.elements.namedItem('student_id').value})});
+    const data=await response.json();
+    if(!response.ok||data.ok!==true){lookupMessage.textContent=data.message||'예약을 확인하지 못했습니다. 다시 시도해 주세요.';return}
+    if(!data.found){lookupResult.dataset.state='not-found';query('resultTitle').textContent='예약 내역이 없어요';query('resultDescription').textContent='예약 시 입력한 학번과 이름을 확인해 주세요.'}
+    else{
+      const record=data.reservation;
+      displayReservation(record);queueToken=data.refresh_token||'';scheduleQueue(record.status==='pending'?5000:15000);
+    }
+    lookupResult.hidden=false;lookupResult.scrollIntoView({block:'nearest',behavior:'smooth'});
+  }catch{lookupMessage.textContent='연결 상태를 확인한 후 다시 시도해 주세요.'}
+  finally{lookupBusy=false;setTabsDisabled(false);lookupSubmit.disabled=false;lookupSubmit.textContent='예약 내역 확인';lookupName.readOnly=false;lookupStudent.readOnly=false}
+});
+</script></body></html>
